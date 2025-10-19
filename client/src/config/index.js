@@ -13,10 +13,6 @@ export const config = {
   // Environment check
   isDevelopment: import.meta.env.DEV,
   isProduction: import.meta.env.PROD,
-  
-  // WebAuthn settings
-  rpName: 'Secure Web Auth',
-  rpID: import.meta.env.VITE_RP_ID || new URL(APP_ORIGIN).hostname,
 };
 
 export default config;
